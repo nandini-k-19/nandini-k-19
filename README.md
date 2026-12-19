@@ -43,7 +43,7 @@
       </blockquote>
     </td>
     <td width="42%" align="center" valign="middle">
-      <img src="./assets/about-developer.jpg" width="100%" alt="Python Full-Stack, Backend & AI Developer Illustration" />
+      <img src="./assets/about-developer.svg" width="100%" alt="Developer Coding at Night Desk — Unique Animated Illustration" />
     </td>
   </tr>
 </table>
