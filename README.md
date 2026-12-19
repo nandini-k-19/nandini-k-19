@@ -73,15 +73,15 @@
 <table>
   <tr>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO">
+      <a href="https://github.com/nandini-k-19/OIBSIP/tree/main/WebDev-L3-Task1-PizzaDelivery">
         <img src="./assets/project-pizzahub.jpg" width="100%" alt="PizzaHub Full-Stack Pizza Delivery App" />
       </a>
-      <h3><a href="https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO">PizzaHub</a></h3>
-      <p align="left">Full-stack pizza delivery application built with modular FastAPI routes, RESTful endpoints, and a MySQL database.</p>
+      <h3><a href="https://github.com/nandini-k-19/OIBSIP/tree/main/WebDev-L3-Task1-PizzaDelivery">PizzaHub</a></h3>
+      <p align="left">Full-stack pizza delivery &amp; kitchen inventory system built with FastAPI, React, WebSockets, and MySQL/SQLite.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1A103D?style=flat-square&logo=python&logoColor=8A6FDF" alt="Python" />
         <img src="https://img.shields.io/badge/FastAPI-1A103D?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/MySQL-1A103D?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+        <img src="https://img.shields.io/badge/React-1A103D?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
       </p>
     </td>
     <td width="33.3%" align="center" valign="top">
@@ -97,11 +97,11 @@
       </p>
     </td>
     <td width="33.3%" align="center" valign="top">
-      <a href="https://github.com/nandini-k-19/YOUR_PASSWORD_GEN_REPO">
+      <a href="https://github.com/nandini-k-19/OIBSIP/tree/main/python-L1-Task3-RandomPasswordGenerator">
         <img src="./assets/project-password-gen.jpg" width="100%" alt="Secure Password Generator Desktop App" />
       </a>
-      <h3><a href="https://github.com/nandini-k-19/YOUR_PASSWORD_GEN_REPO">Secure Password Generator</a></h3>
-      <p align="left">Desktop Python application supporting custom length and character types, input validation, and exception handling.</p>
+      <h3><a href="https://github.com/nandini-k-19/OIBSIP/tree/main/python-L1-Task3-RandomPasswordGenerator">Secure Password Generator</a></h3>
+      <p align="left">Desktop Python GUI for cryptographically secure passwords with custom character sets, strength meter, and clipboard copy.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-1A103D?style=flat-square&logo=python&logoColor=8A6FDF" alt="Python" />
         <img src="https://img.shields.io/badge/Tkinter-1A103D?style=flat-square&logo=python&logoColor=34D399" alt="Tkinter" />
@@ -112,15 +112,41 @@
 
 <br/>
 
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/nandini-k-19/OIBSIP/tree/main/python-L1-Task2-BMI%20Calculator">
+        <img src="./assets/project-bmi-calculator.jpg" width="100%" alt="BMI Calculator Health and Fitness App" />
+      </a>
+      <h3><a href="https://github.com/nandini-k-19/OIBSIP/tree/main/python-L1-Task2-BMI%20Calculator">BMI Calculator</a></h3>
+      <p align="left">Real-time BMI health &amp; fitness tracker featuring WHO category classification, user profile tracking, SQLite history storage, and Matplotlib progress charts.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-1A103D?style=flat-square&logo=python&logoColor=8A6FDF" alt="Python" />
+        <img src="https://img.shields.io/badge/Tkinter-1A103D?style=flat-square&logo=python&logoColor=34D399" alt="Tkinter" />
+        <img src="https://img.shields.io/badge/SQLite-1A103D?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Matplotlib-1A103D?style=flat-square&logo=python&logoColor=FBBF24" alt="Matplotlib" />
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/nandini-k-19/OIBSIP/tree/main/python-L1-Task4-BasicWeatherApp">
+        <img src="./assets/project-weather-app.jpg" width="100%" alt="Basic Real-Time Weather App" />
+      </a>
+      <h3><a href="https://github.com/nandini-k-19/OIBSIP/tree/main/python-L1-Task4-BasicWeatherApp">Basic Weather App</a></h3>
+      <p align="left">Real-time desktop weather app with live city search powered by the OpenWeatherMap API, showing temperature, humidity, wind speed, pressure, and conditions.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-1A103D?style=flat-square&logo=python&logoColor=8A6FDF" alt="Python" />
+        <img src="https://img.shields.io/badge/Tkinter-1A103D?style=flat-square&logo=python&logoColor=34D399" alt="Tkinter" />
+        <img src="https://img.shields.io/badge/OpenWeatherMap-1A103D?style=flat-square&logo=icloud&logoColor=38BDF8" alt="OpenWeatherMap API" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <div align="center">
-  <a href="https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO">
-    <img width="360" src="https://github-readme-stats.vercel.app/api/pin/?username=nandini-k-19&repo=YOUR_PIZZAHUB_REPO&bg_color=0D1117&border_color=30363D&title_color=8A6FDF&icon_color=8A6FDF&text_color=C9D1D9" alt="PizzaHub Repository Card" />
-  </a>
   <a href="https://github.com/nandini-k-19/OIBSIP">
-    <img width="360" src="https://github-readme-stats.vercel.app/api/pin/?username=nandini-k-19&repo=OIBSIP&bg_color=0D1117&border_color=30363D&title_color=8A6FDF&icon_color=8A6FDF&text_color=C9D1D9" alt="BrightPath LearnHome Tuition Repository Card" />
-  </a>
-  <a href="https://github.com/nandini-k-19/YOUR_PASSWORD_GEN_REPO">
-    <img width="360" src="https://github-readme-stats.vercel.app/api/pin/?username=nandini-k-19&repo=YOUR_PASSWORD_GEN_REPO&bg_color=0D1117&border_color=30363D&title_color=8A6FDF&icon_color=8A6FDF&text_color=C9D1D9" alt="Secure Password Generator Repository Card" />
+    <img width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=nandini-k-19&repo=OIBSIP&bg_color=0D1117&border_color=30363D&title_color=8A6FDF&icon_color=8A6FDF&text_color=C9D1D9" alt="OIBSIP Repository Card" />
   </a>
 </div>
 
