@@ -28,28 +28,25 @@
 
 ## About Me
 
-Third-year B.Tech Computer Science & Engineering (AI & ML) student at **Bharat Institute of Engineering & Technology** (2024–2028), based in Hyderabad, Telangana, India. I build backend services and full-stack web applications using Python, FastAPI, SQL, and JavaScript, and I am targeting **entry-level Python Full-Stack / Backend Developer** roles (internships welcome) with an interest in AI integration.
-
-```python
-class KomalaNandini:
-    def __init__(self):
-        self.location = "Hyderabad, Telangana, India"
-        self.education = "B.Tech CSE (AI & ML), Bharat Institute of Engineering & Technology (2024-2028)"
-        self.year = "3rd Year"
-        self.target_role = "Entry-level Python Full-Stack / Backend Developer"
-        self.interests = ["Backend Development", "Full-Stack Web Apps", "AI Integration"]
-        self.languages = ["Python", "JavaScript", "SQL"]
-        self.core_stack = ["FastAPI", "RESTful APIs", "MySQL", "SQLite", "HTML5", "CSS3"]
-        self.currently_learning = [
-            "Django",
-            "React.js",
-            "Authentication & Security",
-            "Cloud & Deployment Basics",
-        ]
-
-    def availability(self):
-        return "Open to internships and entry-level opportunities."
-```
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>Third-year B.Tech Computer Science &amp; Engineering (AI &amp; ML) student at <b>Bharat Institute of Engineering &amp; Technology</b> (2024–2028), based in Hyderabad, Telangana, India. I build backend services and full-stack web applications using Python, FastAPI, SQL, and JavaScript, targeting <b>entry-level Python Full-Stack / Backend Developer</b> roles with an interest in AI integration.</p>
+      <blockquote>
+        <p><b>📍 Location:</b> Hyderabad, Telangana, India</p>
+        <p><b>🎓 Education:</b> B.Tech CSE (AI &amp; ML), BIET (2024–2028) · 3rd Year</p>
+        <p><b>🎯 Target Role:</b> Entry-level Python Full-Stack / Backend Developer</p>
+        <p><b>💡 Interests:</b> Backend Development · Full-Stack Web Apps · AI Integration</p>
+        <p><b>🛠️ Core Stack:</b> Python · FastAPI · RESTful APIs · MySQL · SQLite · HTML5 · CSS3 · JavaScript</p>
+        <p><b>📚 Currently Learning:</b> Django · React.js · Authentication &amp; Security · Cloud &amp; Deployment</p>
+        <p><b>🟢 Availability:</b> Open to internships and entry-level opportunities</p>
+      </blockquote>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/about-developer.jpg" width="100%" alt="Python Full-Stack, Backend & AI Developer Illustration" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -73,6 +70,48 @@ class KomalaNandini:
 
 ## Projects
 
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO">
+        <img src="./assets/project-pizzahub.jpg" width="100%" alt="PizzaHub Full-Stack Pizza Delivery App" />
+      </a>
+      <h3><a href="https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO">PizzaHub</a></h3>
+      <p align="left">Full-stack pizza delivery application built with modular FastAPI routes, RESTful endpoints, and a MySQL database.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-1A103D?style=flat-square&logo=python&logoColor=8A6FDF" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-1A103D?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/MySQL-1A103D?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      </p>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/nandini-k-19/OIBSIP">
+        <img src="./assets/project-brightpath.jpg" width="100%" alt="BrightPath LearnHome Tuition Website" />
+      </a>
+      <h3><a href="https://github.com/nandini-k-19/OIBSIP">BrightPath LearnHome</a></h3>
+      <p align="left">Responsive tuition website featuring tutor profiles, programs, fee plans, and JavaScript filtering by class and subject.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-1A103D?style=flat-square&logo=html5&logoColor=F97316" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1A103D?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-1A103D?style=flat-square&logo=javascript&logoColor=FDE047" alt="JavaScript" />
+      </p>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/nandini-k-19/YOUR_PASSWORD_GEN_REPO">
+        <img src="./assets/project-password-gen.jpg" width="100%" alt="Secure Password Generator Desktop App" />
+      </a>
+      <h3><a href="https://github.com/nandini-k-19/YOUR_PASSWORD_GEN_REPO">Secure Password Generator</a></h3>
+      <p align="left">Desktop Python application supporting custom length and character types, input validation, and exception handling.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-1A103D?style=flat-square&logo=python&logoColor=8A6FDF" alt="Python" />
+        <img src="https://img.shields.io/badge/Tkinter-1A103D?style=flat-square&logo=python&logoColor=34D399" alt="Tkinter" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 <div align="center">
   <a href="https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO">
     <img width="360" src="https://github-readme-stats.vercel.app/api/pin/?username=nandini-k-19&repo=YOUR_PIZZAHUB_REPO&bg_color=0D1117&border_color=30363D&title_color=8A6FDF&icon_color=8A6FDF&text_color=C9D1D9" alt="PizzaHub Repository Card" />
@@ -85,50 +124,38 @@ class KomalaNandini:
   </a>
 </div>
 
-<br/>
+---
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**PizzaHub**](https://github.com/nandini-k-19/YOUR_PIZZAHUB_REPO) | Full-stack pizza delivery application built with modular FastAPI routes, RESTful endpoints, and a MySQL database. | Python, FastAPI, MySQL, HTML, CSS, JavaScript |
-| [**BrightPath LearnHome Tuition**](https://github.com/nandini-k-19/OIBSIP) | Responsive tuition website featuring tutor profiles, programs, fee plans, and JavaScript filtering by class and subject. | HTML5, CSS3, JavaScript |
-| [**Secure Password Generator**](https://github.com/nandini-k-19/YOUR_PASSWORD_GEN_REPO) | Desktop Python application supporting custom length and character types, input validation, and exception handling. | Python, Tkinter |
+## Experience
+
+> **Python Programming Intern & Web Development Intern** — *Oasis Infobyte (Remote)*  
+> `Aug 2026 – Sep 2026` &nbsp;·&nbsp; ![Star Performer](https://img.shields.io/badge/Recognition-Star%20Performer-8A6FDF?style=flat-square)
+> - Completed Python application tasks applying input validation, exception handling, debugging, and testing.
+> - Built responsive layouts and interactive frontend features with HTML, CSS, and JavaScript.
+
+> **Campus Ambassador** — *Inspire Leap Pvt. Ltd.*  
+> `Aug 2026 – Sep 2026`
 
 ---
 
-## Experience, Education & Certifications
+## Education
 
-<table>
-  <tr>
-    <th width="50%">Experience</th>
-    <th width="50%">Education &amp; Certifications</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <p><b>Python Programming Intern &amp; Web Development Intern</b><br/>
-      Oasis Infobyte (Remote) · Aug–Sep 2026<br/>
-      <i>Recognition:</i> Star Performer</p>
-      <ul>
-        <li>Completed Python application tasks applying input validation, exception handling, debugging, and testing.</li>
-        <li>Built responsive layouts and interactive frontend features with HTML, CSS, and JavaScript.</li>
-      </ul>
-      <p><b>Campus Ambassador</b><br/>
-      Inspire Leap Pvt. Ltd. · Aug–Sep 2026</p>
-    </td>
-    <td valign="top">
-      <p><b>B.Tech in CSE (AI &amp; ML)</b><br/>
-      Bharat Institute of Engineering &amp; Technology · 2024–2028<br/>
-      <i>Current:</i> Third Year</p>
-      <ul>
-        <li>Python Programming — CynoHub (Apr 2026)</li>
-        <li>Python Internship — Oasis Infobyte (Aug 2026)</li>
-        <li>MongoDB Overview: Core Concepts and Architecture (Jul 2026)</li>
-        <li>Campus Ambassador — Inspire Leap (Sep 2026)</li>
-        <li>MS Office &amp; Advanced Excel</li>
-        <li>Smart India Hackathon 2025 (Participation)</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+> **B.Tech in Computer Science & Engineering (AI & ML)**  
+> **Bharat Institute of Engineering & Technology (BIET)** — Hyderabad, Telangana  
+> `2024 – 2028` &nbsp;·&nbsp; ![Current Year](https://img.shields.io/badge/Status-Third%20Year-1A103D?style=flat-square&logoColor=8A6FDF)
+
+---
+
+## Certifications & Achievements
+
+| Credential / Event | Issuer | Date |
+| :--- | :--- | :--- |
+| **Python Programming** | CynoHub | Apr 2026 |
+| **Python Internship** | Oasis Infobyte | Aug 2026 |
+| **MongoDB Overview: Core Concepts and Architecture** | MongoDB | Jul 2026 |
+| **Campus Ambassador** | Inspire Leap Pvt. Ltd. | Sep 2026 |
+| **MS Office & Advanced Excel** | — | — |
+| **Smart India Hackathon 2025** | Participation | 2025 |
 
 ---
 
@@ -162,15 +189,20 @@ class KomalaNandini:
 
 <br/>
 
+### Activity Graph & Productive Time
+
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nandini-k-19&bg_color=0D1117&color=C9D1D9&line=8A6FDF&point=B7A6F6&area=true&area_color=8A6FDF&title_color=8A6FDF&hide_border=false" alt="GitHub Activity Graph" />
+  <img width="64%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nandini-k-19&theme=dracula" alt="GitHub Contribution Activity Graph" />
+  <img width="34%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nandini-k-19&theme=dracula&utcOffset=5.5" alt="GitHub Productive Time Graph" />
 </div>
 
 <br/>
 
+### GitHub Trophies
+
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img width="95%" src="https://github-profile-trophy.vercel.app/?username=nandini-k-19&theme=dracula&no-bg=false&no-frame=false&column=6&row=1&margin-w=10&margin-h=10" alt="GitHub Trophies" />
+  <a href="https://github.com/nandini-k-19">
+    <img width="95%" src="https://github-trophies.vercel.app/?username=nandini-k-19&theme=dracula&no-bg=false&no-frame=false&column=6&row=1&margin-w=10&margin-h=10" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -186,9 +218,4 @@ class KomalaNandini:
   <a href="mailto:komalanandini.19@gmail.com">
     <img src="https://img.shields.io/badge/Send%20an%20Email-1A103D?style=for-the-badge&logo=gmail&logoColor=8A6FDF" alt="Send an Email" />
   </a>
-</div>
-
-<!-- Footer -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8A6FDF,50:4B2E83,100:1A103D&height=120&section=footer" alt="Footer Banner" />
 </div>
